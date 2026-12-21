@@ -47,5 +47,5 @@ python3 -m pip install pandas scikit-learn openpyxl jupyter
 - Encoded dataset exported as `final.xlsx`
 
 ## Project structure
-- `B Dummies_GC.ipynb` — dummy variable encoding workflow
-- `B Example 1 - Data Encoding.xlsx` — dataset
+- `B Dummies_GC.ipynb`: dummy variable encoding workflow
+- `B Example 1 - Data Encoding.xlsx`: dataset
